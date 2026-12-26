@@ -27,6 +27,10 @@ print()
 #The script should work on any linux system with python3 installed as long as the wordlist_path refers to a location where rockyou.txt can be found.
 VERSION="1.0.4"
 wordlist_path = Path ("/usr/share/wordlists/rockyou.txt")
+def require_linux():
+    if platform.system() != "Linux":
+        print("This script requires Linux. Please switch to a Linux system.")
+        raise SystemExit(1)
 parser = argparse.ArgumentParser(
     description="This script checks whether a password appears in the wordlist rockyou.txt. Enter the password you want to check and press enter"
 )
