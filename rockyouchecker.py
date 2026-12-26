@@ -71,7 +71,7 @@ try:
     else:
         print("No! The password is not in the wordlist rockyou.txt.")
 except FileNotFoundError:
-    print(f"Could not find the wordlist: {wordlist_path}")
+    print(f"Could not find the wordlist: {wordlist_path} Please check whether the file rockyou.txt.gz needs to be unzipped."  )
 except UnicodeDecodeError:
     print(
         f"Could not read {wordlist_path} as UTF-8. "
