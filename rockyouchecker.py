@@ -25,15 +25,12 @@ print()
 #Before you run this script you must unzip the rockyou.txt file in /usr/share/wordlists.
 #This script was written for Kali Linux and it refers to the standard location of the rockyou-wordlist in Kali Linux. 
 #The script should work on any linux system with python3 installed as long as the wordlist_path refers to a location where rockyou.txt can be found.
-VERSION="1.0.2"
+VERSION="1.0.3"
 wordlist_path = Path ("/usr/share/wordlists/rockyou.txt")
 parser = argparse.ArgumentParser(
     description="This script checks whether a password appears in the wordlist rockyou.txt. Enter the password you want to check and press enter"
 )
 
-parser = argparse.ArgumentParser(
-    description="Check whether a password appears in the wordlist."
-)
 parser.add_argument(
     "--version",
     action="version",
