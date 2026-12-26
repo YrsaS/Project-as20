@@ -28,3 +28,13 @@ user-entered password appears in a local wordlist.
 - Clearly explain that a wordlist match is one limited check, not a complete
   password-security assessment.
 - Document any changed requirements or command-line options.
+
+## Safe-use boundaries
+This project is for learning about password security and checking user-provided
+passwords against a local wordlist.
+
+- Use it only with passwords you own or have explicit permission to check.
+- Keep checks local; do not add network transmission or remote checking.
+- Do not add bulk checking, account-login attempts, or password collection.
+- Do not store or log entered passwords.
+- Keep the tool's purpose and limitations clear in its documentation.
