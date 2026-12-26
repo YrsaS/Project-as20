@@ -36,4 +36,4 @@ tool locally for their own awareness.
 
 ## Success criteria
 A new user can understand the tool's purpose, configure the local wordlist,
-run a basic check, and understand what the result does—and does not—mean.
+run a basic check, and understand what the result does and does not mean.
