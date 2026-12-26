@@ -19,3 +19,13 @@ Before running the script, unzip `rockyou.txt` in `/usr/share/wordlists`.
 3. Make sure Python 3 is installed.
 4. Open a terminal and run the script with: `python3 rockyouchecker.py`
 5. Enter the password you want to check.
+
+## Command-Line Options
+- `--help`: Displays information about the script and its available options, then exits.
+- `--version`: Displays the script’s version number, then exits.
+
+Run either option from a terminal:
+
+python3 rockyouchecker.py --help
+python3 rockyouchecker.py --version
+
