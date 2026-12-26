@@ -30,3 +30,5 @@ python3 rockyouchecker.py --help
 
 python3 rockyouchecker.py --version
 
+## What it looks like:
+![demo.png](demo.png)
