@@ -1,5 +1,5 @@
 # Project-as20
-Project repository
+Project repository for rockyouchecker.py
 ## Description
 This script was created as a project for the Applied Script course at FSH. It is designed as a security tool that lets users quickly check whether a password appears in a specified wordlist.
 
