@@ -27,5 +27,6 @@ Before running the script, unzip `rockyou.txt` in `/usr/share/wordlists`.
 Run either option from a terminal:
 
 python3 rockyouchecker.py --help
+
 python3 rockyouchecker.py --version
 
