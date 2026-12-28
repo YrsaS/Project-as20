@@ -33,7 +33,7 @@ def require_linux():
         print("This script requires Linux. Please switch to a Linux system.")
         raise SystemExit(1)
 parser = argparse.ArgumentParser(
-    description="This script checks whether a password appears in the wordlist rockyou.txt. Enter the password you want to check and press enter"
+    description="This script checks whether a password appears in the wordlist rockyou.txt. Enter the password you want to check and press enter. Check the README.md file for more information."
 )
 
 parser.add_argument(
